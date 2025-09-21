@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Todo-list</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+  
+  <!-- container -->
+  <div class="container">
+    <div class="todo-list">
+      <h1>To-do List</h1>
+
+      <div class="row">
+        <input type="text" id="input-box" placeholder="Add your task...">
+        <button id="add-btn">Add</button>
+      </div>
+
+      <ul id="list-container"></ul>
+
+      <!-- Control buttons -->
+      <div class="controls">
+        <button id="mark-all-btn">Mark All Complete</button>
+        <button id="clear-completed-btn">Clear Completed</button>
+      </div>
+
+      <!-- Task counter -->
+      <div id="task-counter">Total: 0 Completed: 0 Remaining: 0</div>
+
+      <!-- vanta animation  -->
+       <div id="vanta-bg"></div>
+
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+  
+  <script src="dist/todo.js"></script>
+</body>
+
+</html>
